@@ -5,7 +5,7 @@
     error_reporting(E_ALL); // 모든 종류의 에러와 경고를 감지
     ini_set('display_errors', '1'); // 감지한 에러를 웹 브라우저 화면에 표시
 }
-
+     
 //db.php를 로드
 require_once 'db.php';
 
